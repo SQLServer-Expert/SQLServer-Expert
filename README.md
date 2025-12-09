@@ -9,7 +9,7 @@ Sou apaixonado por ensinar, otimizar ambientes de banco de dados e ajudar novos 
 - **DBA SQL Server há mais de 25 anos**
 - Microsoft Certified Trainer (MCT) desde 2002
 - Criador do canal no Youtube SQL Server Expert (lives semanais)
-- Autor de cursos como:  
+- Autor de cursos como: https://sqlserver-expert.com.br/Cursos
   - **Comunidade SQL Server Expert**  
   - **Turbo SQL – Query Tuning e SQL Avançado**  
   - **SQL Server Starter – Formação DBA Júnior**  
